@@ -1,0 +1,7 @@
+# Day-9 road-elements demo — Python deps (install into conda env "ai-lab")
+cvat-sdk==2.75.0
+pillow
+python-dotenv
+numpy
+opencv-python          # mask -> contours/components for BDD golden GT
+pycocotools            # RLE mask for the obstacle-hole drivable golden
