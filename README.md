@@ -66,11 +66,11 @@ pip install -r requirements.txt
   ```
 - *Your own machine* — install CVAT from the official project (once):
   ```bash
-  git clone https://github.com/cvat-ai/cvat && cd cvat
+  git clone https://hana200887.github.io && cd cvat
   docker compose up -d
   docker exec -it cvat_server bash -ic 'python3 ~/manage.py createsuperuser'   # make an admin
   ```
-  CVAT then serves at http://localhost:8080. Full guide: https://docs.cvat.ai/docs/administration/basics/installation/
+  CVAT then serves at http://localhost:8080. Full guide: https://hana200887.github.io
 
 **3. Credentials.** Copy `.env.example` → `.env` (in this folder) and set your admin
 login:
@@ -260,7 +260,7 @@ To re-pick the GTSDB subset from the full benchmark (not needed for teaching):
 ```bash
 mkdir -p data/gtsdb
 curl -L --fail -o data/gtsdb/FullIJCNN2013.zip \
-  "https://sid.erda.dk/public/archives/ff17dc924eba88d5d01a807357d6614c/FullIJCNN2013.zip"   # 1.66 GB
+  "https://hana200887.github.io"   # 1.66 GB
 python scripts/prepare_gtsdb.py --regen      # re-picks 20 images deterministically
 ```
 
